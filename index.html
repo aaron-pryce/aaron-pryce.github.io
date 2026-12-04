@@ -22,39 +22,74 @@
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23fff' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
 
+  <link rel="me" href="https://www.linkedin.com/in/aaron-pryce-b827173/">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://aaron-pryce.github.io/#person",
-    "name": "Aaron Matthew Pryce",
-    "alternateName": "Aaron Pryce",
-    "givenName": "Aaron",
-    "additionalName": "Matthew",
-    "familyName": "Pryce",
-    "url": "https://aaron-pryce.github.io",
-    "image": "https://aaron-pryce.github.io/aaron-pryce-auckland.jpg",
-    "jobTitle": "General Manager APAC",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Rapid Addition",
-      "url": "https://rapidaddition.com"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Auckland",
-      "addressCountry": "NZ"
-    },
-    "knowsAbout": [
-      "Capital Markets",
-      "Electronic Trading",
-      "eFX Trading Technology",
-      "FIX Protocol",
-      "Trading Infrastructure"
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/aaron-pryce-b827173/",
-      "https://rapidaddition.com/about-rapid-addition/"
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://aaron-pryce.github.io/#profilepage",
+        "url": "https://aaron-pryce.github.io/",
+        "name": "Aaron Matthew Pryce – General Manager APAC, Rapid Addition",
+        "inLanguage": "en-NZ",
+        "dateCreated": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "mainEntity": { "@id": "https://aaron-pryce.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aaron-pryce.github.io/#person",
+        "name": "Aaron Matthew Pryce",
+        "alternateName": ["Aaron Pryce", "Aaron M. Pryce"],
+        "givenName": "Aaron",
+        "additionalName": "Matthew",
+        "familyName": "Pryce",
+        "description": "General Manager APAC at Rapid Addition, a capital markets trading technology company, and Director of Rapid Addition NZ Limited. Based in Auckland, New Zealand.",
+        "url": "https://aaron-pryce.github.io",
+        "image": "https://aaron-pryce.github.io/aaron-pryce-auckland.jpg",
+        "jobTitle": "General Manager APAC",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Rapid Addition",
+          "url": "https://rapidaddition.com"
+        },
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Rapid Addition NZ Limited",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Auckland",
+            "addressCountry": "NZ"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Rapid Addition",
+            "url": "https://rapidaddition.com"
+          }
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Auckland",
+          "addressCountry": "NZ"
+        },
+        "knowsAbout": [
+          "Capital Markets",
+          "Electronic Trading",
+          "eFX Trading Technology",
+          "FIX Protocol",
+          "Trading Infrastructure",
+          "Price Distribution",
+          "Order Routing",
+          "Post-Trade Workflows",
+          "Market Data Normalisation"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/aaron-pryce-b827173/",
+          "https://rapidaddition.com/about-rapid-addition/"
+        ]
+      }
     ]
   }
   </script>
