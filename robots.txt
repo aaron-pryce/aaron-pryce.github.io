@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aaron-pryce.github.io/sitemap.xml
